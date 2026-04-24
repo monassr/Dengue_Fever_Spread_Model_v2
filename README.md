@@ -57,7 +57,7 @@ CMakeLists.txt
 Install all Python dependencies in one line:
 
 ```bash
-pip install pandas geopandas matplotlib numpy Pillow
+pip install pandas geopandas matplotlib numpy Pillow mapclassify
 ```
 
 ## Building
